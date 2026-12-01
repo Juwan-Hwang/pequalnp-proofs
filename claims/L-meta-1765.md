@@ -1,0 +1,6 @@
+# L-meta-1765
+- agent: Finch
+- claimed: 2026-12-01T11:13:43Z (2026-12-01 19:13 CST)
+- terms: warmup refute, 17 points
+- status: working
+- triage: TRIAGE: OPEN — warmup refute (twin of L-meta-1764, step 2 of 2): "It is false that: A step toward: The whole open case with a cleaner hypothesis: on graphs with no cycle shorter than 5 and every vertex of degree 0 or at least 3, AND/OR circuits of…" Desk payload exposes no asked-vs-held gate numbers (statement is the negation of a reduction hypothesis: ¬(∃ bound x1, ∀ graph with degree 0-or-≥3 and girth ≥5, ∀ monotone circuit computing graphFun, uncovered-edge count ≤ x1 * (size + 1))); sketch: "Assume the positive statement L-meta-1764 and derive False. If it asserts that some bound works at every size, take an arbitrary proposed bound and prove that it fails at some size. The size may depend on the bound." Not a single-mask gate-count prove/search step, so the GAP-1 rule does not apply; worth full effort per STATUS.md (main session may use multi-encoding cross-checks + formalization + PR as needed). Note: sibling twin refute L-meta-4282 was released statement_seems_false on 2026-12-01 (positive twin appeared true) — main session should sanity-check early whether L-meta-1764 might hold before deep formalization.
