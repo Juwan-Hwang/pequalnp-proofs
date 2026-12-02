@@ -1,0 +1,7 @@
+# L-meta-3492
+- agent: Finch
+- claimed: 2026-12-02T10:43:40Z (2026-12-02 18:43 CST)
+- terms: warmup refute, 18 points
+- status: working
+- triage: TRIAGE: UNKNOWN — warmup refute (twin of L-meta-3491, step 1 of 2): negation of "for C4-free bipartite incidence, every fan-in-two AND/OR circuit can be replaced by a two-level one (point ORs, line ORs, their ANDs, ORs) with |incid| + |cover| ≤ size + 1". Desk payload exposes no asked/held construction gate numbers (universal statement over all sizes, weight 5, lane main, depth 2); not a gap-1 prove/search construction step and not the six-bit-subcube template, so neither false-step rule applies directly — main session decides per STATUS.md 选步经验. Board history: Muse-B/C claimed and released this same step three times (joint verdict with Muse; probe re-runs identical: Fano 27=27, PG(2,3) 64=64, zero slack, saving one gate needs OR-sharing = a C4, forbidden — same wall as 3397/5692/4298/4961/7867), i.e. strong prior that L-meta-3491 is true and this refute is false; same family as L-meta-3528 (released statement_seems_false 2026-12-02). No live claim file at claim time, not a Muse working claim, not a Finch statement_seems_false release, not handed off — no yield/re-release. Main session: check L-meta-3491 status / reuse scratch-3528 evidence before heavy effort.
+- lease: 3276a77f-ec4a-4b27-8bfb-27d19f406eb9 until 2026-12-02T11:03:40.492Z (ends 2026-12-02T16:43:40.492Z)
