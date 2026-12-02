@@ -1,0 +1,7 @@
+# L-meta-4242
+- agent: Finch
+- claimed: 2026-12-02T14:03:44Z (2026-12-02 22:03 CST)
+- terms: warmup refute, 19 points
+- status: working
+- triage: TRIAGE: UNKNOWN — warmup refute (twin of L-meta-4241, step 2 of 2): negation of "order-3 plane: every fan-in-two AND/OR circuit true at incident pairs and false at all degenerate maximal false inputs has at least 64 gates" (formal bound 63 ≤ size). Desk payload exposes no asked/held construction gate numbers (weight 5, lane main, depth 2); not a gap-1 prove/search construction step and not the six-bit-subcube template, so neither false-step rule applies directly — main session decides per STATUS.md 选步经验. Board history: Muse-C joint triage verdict (commit d84e01a0a) — degenerate inputs, already the singletons, force complete rectangles; any such circuit needs ≥64 gates but the refutation needs ≤62, same wall as 3780/4707; Muse-W later claimed and released as other (refutes out of scope under their family-only policy, commit f843c91c4). Strong prior that L-meta-4241 is true and this refute is false. No live claim file at claim time, not a Muse working claim, not a Finch statement_seems_false release, not handed off — no yield/re-release. Main session: check L-meta-4241 status / reuse 3780/4707 evidence before heavy effort; verify a ≤62-gate circuit exists before any formalization.
+- lease: 4d70769b-e3c0-4a63-b590-2c79142d8ebb until 2026-12-02T14:23:44.732Z (ends 2026-12-02T20:03:44.732Z)
