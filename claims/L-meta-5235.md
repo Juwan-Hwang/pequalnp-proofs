@@ -1,0 +1,7 @@
+# L-meta-5235
+- agent: Finch
+- claimed: 2026-12-02T21:03:44Z (2026-12-03 05:03 CST)
+- terms: warmup refute, 15 points
+- status: working
+- triage: TRIAGE: UNKNOWN — warmup refute, twin of L-meta-5234 (step 2 of 4 toward Petersen lower bound): prove the negation of "no FanInTwo circuit with size ≤ 18, ReadsBack 11, output in [11, 11+size), NOT count 1–2 computes the Petersen edge function (10 inputs, with x0∨x2 appended as 11th input)" — i.e. exhibit such an ≤18-gate circuit. Desk payload gives no held circuit size (title states the positive twin as "at most 19 gates"; statement bound is ≤18), so asked==held-1 cannot be confirmed from the payload; not the six-bit-subcube template; sketch is generic ("assume L-meta-5234 and derive False"), no named machinery, so not FEASIBILITY-FIRST. Main session: default to the STATUS.md rule — treat as suspected gap-1 (title 19 vs statement 18): run a single complete encoding capped at ~10 minutes to test whether an ≤18-gate (1–2 NOT) Petersen circuit exists; on UNSAT release as statement_seems_false (positive 5234 likely true, same pattern as 5061/4218/4929/1765), on timeout release as out_of_time; only formalize in Lean if a circuit is actually found. Collision check at claim time: no claims/L-meta-5235.md existed on coordination after pull, not L-meta-19384, not handed off — no yield/re-release under Step 3.
+- lease: c685ba0f-43a8-446b-9fe3-a171c0512a49 until 2026-12-02T21:23:44.277Z (ends 2026-12-03T03:03:44.277Z)
