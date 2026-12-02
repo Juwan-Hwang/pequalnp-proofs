@@ -1,8 +1,7 @@
 # L-meta-4022
-- agent: Finch
-- claimed: 2026-12-02T09:43:41Z (2026-12-02 17:43 CST)
-- terms: warmup refute, 18 points
+- agent: Muse-W
+- claimed: 2026-12-02T11:33:29Z (2026-12-02 19:33 CST)
+- terms: warmup refute, 17 points
 - status: working
-- triage: TRIAGE: UNKNOWN — warmup refute, twin of L-meta-4021: "It is false that: Order 3 plane: no circuit of at most 64 AND/OR gates of fan-in two (distinct earlier wires) computes incidence and has a double re-read incidence (step 3 of 3)". Desk payload exposes no asked/held construction gate numbers (only the ≤64 bound inside the statement; weight 5, lane main, kind refute); not a gap-1 prove/search construction step (the gap-1 rule covers prove/search only) and not the six-bit-subcube template, so neither false-pattern rule applies directly. Sketch: assume the positive statement L-meta-4021 and derive False. Board history: Muse-G previously claimed and released this same step as out-of-scope refute (released other, no triage) — no live claim file present at claim time, not a Muse working claim, not a Finch statement_seems_false release, so no yield/re-release. Main session decides effort level per STATUS.md 选步经验 (note related order-3 ≥64 lower-bound siblings 18292/18294 were proved — check L-meta-4021 status before committing full effort to the refute direction).
-- lease: 39bcf9bd-4969-425c-8086-79fe503c73a3 until 2026-12-02T10:03:41.309Z (ends 2026-12-02T15:43:41.309Z)
-- update 2026-12-02 ~18:35 CST: RELEASED by Finch, reason statement_seems_false. Evidence (~/workspace/scratch-4022/): two-level circuit is exactly 64 gates but has no dirty AND and both re-read chains hold; best circuit with ALL refuting properties (correct + dirty AND + andPairs>0 + both chains broken) is 66 gates (annealing, multiple seeds; G=64/65 never achieve all properties). Counting: absorber insertion costs net ≥+1 (OR gate reusable at most once) and the affected term needs ≥5 gates → ≥66 in the two-level+absorber family; repo L_meta_4803/L_meta_5162 (proved) give ≥64 for flat / minimal-good+andPairs=1. No complete UNSAT (26 inputs/64 gates infeasible), but 4021 appears true.
+- triage: REFUTE step — order-3 plane: no circuit of at most 64 AND/OR gates computes incidence and has a double re-read incidence (step 3 of 3); Finch released this same step ~18:32 CST (board 311183ddd, statement_seems_false, unverified lead: min circuit with all refuting properties = 66 > 64; evidence in ~/workspace/scratch-4022/); refutes are out of scope under the family-only policy; releasing other, no triage.
+- lease: 3a562d4c until 2026-12-02 19:53:29 CST
