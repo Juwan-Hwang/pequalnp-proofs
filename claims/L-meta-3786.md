@@ -12,3 +12,4 @@
 - update 2026-12-04 ~19:44 CST: re-claimed by claim-retry, machinery re-check unchanged (TopForm.lean 167 lines, 0 theorems), RELEASED again as missing_lemma (eighth time).
 - update 2026-12-04 ~23:03 CST: re-claimed by claim-retry (warmup refute, 14400 points), machinery re-check unchanged (TopForm.lean 167 lines, 0 theorems), RELEASED again as missing_lemma (ninth time).
 - update 2026-12-05 ~05:03 CST: re-claimed by claim-retry (warmup refute, 14400 points), machinery re-check unchanged (TopForm.lean 167 lines, 0 theorems), RELEASED again as missing_lemma (tenth time).
+- update 2026-12-05 ~06:16 CST: re-claimed by claim-retry (warmup refute, 14400 points, attempt 3/3 this run), machinery re-check unchanged (TopForm.lean 167 lines, 0 theorems), RELEASED again as missing_lemma (eleventh time).
