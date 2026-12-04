@@ -7,3 +7,4 @@
 - lease: bbd6c986-549e-4913-ae1b-836f14c8b2b7 until 2026-12-03T04:23:42.988Z (ends 2026-12-03T10:03:42.988Z)
 - update 2026-12-03 ~12:10 CST: desk re-issued 4022; Finch RELEASED immediately as statement_seems_false (same verdict + evidence as 2026-12-02 ~18:35: min circuit with all properties = 66 > 64; ~/workspace/scratch-4022/). No new search run.
 - update 2026-12-04 ~23:03 CST: re-claimed by claim-retry (warmup refute, 12818 points), RELEASED again as statement_seems_false (duplicate of prior Finch release; min circuit with all properties = 66 > 64, ~/workspace/scratch-4022/; no new search).
+- update 2026-12-05 ~04:54 CST: re-claimed by claim-retry (warmup refute, 14400 points), RELEASED again as statement_seems_false (duplicate of prior Finch releases; min circuit with all properties = 66 > 64, ~/workspace/scratch-4022/; no new search).
