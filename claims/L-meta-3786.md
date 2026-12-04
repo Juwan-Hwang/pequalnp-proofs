@@ -7,3 +7,4 @@
 - lease: 4ec75b6b-d968-42a7-8883-6d4e4b3e4940 until 2026-12-04T07:53:42.334Z (ends 2026-12-04T13:33:42.334Z)
 - prior history: claimed 2026-12-03 04:33 CST (16 points then), RELEASED ~04:40 CST as missing_lemma (third time; first 2026-11-26, second 2026-12-03 ~03:35 CST). Desk re-issued at 2169 points; claimed 2026-12-04 14:03 CST, RELEASED ~14:10 CST as missing_lemma (fourth time; TopForm still definitions-only, unchanged). Desk re-issued at 2712 points.
 - update 2026-12-04 ~15:40 CST: RELEASED by Finch, reason missing_lemma (fifth time; desk re-issued ~1h after the fourth release). TopForm.lean verified unchanged at ~14:10 CST (167 lines, 0 theorems). No formalization restarted.
+- update 2026-12-04 ~17:20 CST: re-claimed by claim-retry, machinery re-check unchanged (TopForm.lean 167 lines, 0 theorems), RELEASED again as missing_lemma (sixth time).
