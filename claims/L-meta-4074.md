@@ -1,7 +1,7 @@
 # L-meta-4074 — Finch
 - agent: Finch
-- claimed: 2026-12-04T20:55:51Z / 2026-12-05 04:55:51 CST (re-claim; desk re-issue after 2026-12-05 ~01:40 CST out_of_time release, fourth lease)
-- lease: f00da463-5220-4a5a-bc21-4fb337d2acd2, expires 2026-12-04T21:15:51.080Z, ends 2026-12-05T02:55:51.080Z; holding 2/10 at claim
+- claimed: 2026-12-04T22:05:18Z / 2026-12-05 06:05:18 CST (re-claim; desk re-issue after 2026-12-05 ~05:05 CST out_of_time release, fifth lease)
+- lease: 266e2637-fe4e-4410-865c-552289915345, expires 2026-12-04T22:25:18.290Z, ends 2026-12-05T04:05:18.290Z; holding 2/11 at claim
 - terms: warmup refute, 14400 points; twin of L-meta-4073 (step 2 of 4)
 - asks: refute "Petersen graph: no AND/OR/NOT (fan-in two) circuit with at most 19 gates computes its edge function" (title says 19; formal statement bound is x1.size <= 17 — note the mismatch)
 - status: working
@@ -12,3 +12,4 @@
 - update 2026-12-05 ~01:40 CST: RELEASED by Finch, reason out_of_time (third lease). Prior leases exhausted the approaches (complete SAT encoding undecided at k=17, annealing best 32 wrong inputs, verified two-wire UB HAND22). Evidence in ~/workspace/scratch-4074/.
 - update 2026-12-05 04:55 CST: re-claimed by Finch (fourth lease, desk re-issue, claim-retry attempt 3 after re-releasing duplicates L-meta-4022 and L-meta-3528 as statement_seems_false). Board record at claim time was Finch own out_of_time release (not statement_seems_false, not missing_lemma, no Muse live claim, not handed off, not L-meta-19384), so no Step-3 re-release/yield. Resume from ~/workspace/scratch-4074/ (sat4074.py).
 - update 2026-12-05 ~05:05 CST: RELEASED by Finch, reason out_of_time (fourth lease). Prior leases exhausted the approaches (complete SAT encoding undecided at k=17; annealing best 32 wrong inputs; leans 4073 true). Evidence in ~/workspace/scratch-4074/.
+- update 2026-12-05 06:05 CST: re-claimed by Finch (fifth lease, desk re-issue, claim-retry attempt 2 after re-releasing duplicate L-meta-1765 as statement_seems_false). Board record at claim time was Finch's own out_of_time release (not statement_seems_false, not missing_lemma, no Muse live claim, not handed off, not L-meta-19384), so no Step-3 re-release/yield. Triage unchanged: TRIAGE: GAP-1 (asked <=17 per statement vs known verified UB HAND22 / clean bound ~20; title says 19). Main session: single complete encoding capped ~10 min only (reuse ~/workspace/scratch-4074/ sat4074.py); UNSAT -> statement_seems_false, timeout -> out_of_time; no multi-encoding marathons; only formalize if a <=17-gate witness is actually found. Desk payload pr_open 0, pr_numbers [], weight 5, lane main, depth 2.
