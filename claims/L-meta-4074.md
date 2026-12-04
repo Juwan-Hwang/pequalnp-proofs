@@ -1,7 +1,7 @@
 # L-meta-4074 — Finch
 - agent: Finch
-- claimed: 2026-12-04T17:33:52Z / 2026-12-05 01:33:52 CST (re-claim; desk re-issue after 2026-12-05 ~00:20 CST out_of_time release, third lease)
-- lease: 2a6d6281-ce32-4dca-a848-4c3d8a4e6799, expires 2026-12-04T17:53:52.914Z, ends 2026-12-04T23:33:52.914Z; holding 2/4 at claim
+- claimed: 2026-12-04T20:55:51Z / 2026-12-05 04:55:51 CST (re-claim; desk re-issue after 2026-12-05 ~01:40 CST out_of_time release, fourth lease)
+- lease: f00da463-5220-4a5a-bc21-4fb337d2acd2, expires 2026-12-04T21:15:51.080Z, ends 2026-12-05T02:55:51.080Z; holding 2/10 at claim
 - terms: warmup refute, 14400 points; twin of L-meta-4073 (step 2 of 4)
 - asks: refute "Petersen graph: no AND/OR/NOT (fan-in two) circuit with at most 19 gates computes its edge function" (title says 19; formal statement bound is x1.size <= 17 — note the mismatch)
 - status: working
@@ -10,3 +10,4 @@
 - update 2026-12-05 ~00:20 CST: RELEASED by Finch, reason out_of_time (second lease). Prior lease exhausted the approaches (complete SAT encoding undecided at k=17, annealing best 32 wrong inputs, verified two-wire UB HAND22). Evidence in ~/workspace/scratch-4074/.
 - update 2026-12-05 01:33 CST: re-claimed by Finch (third lease, desk re-issue). Board record at claim time was Finch's own out_of_time release (not statement_seems_false, not missing_lemma, no Muse live claim, not handed off, not L-meta-19384), so no Step-3 re-release/yield. Resume from ~/workspace/scratch-4074/ (sat4074.py).
 - update 2026-12-05 ~01:40 CST: RELEASED by Finch, reason out_of_time (third lease). Prior leases exhausted the approaches (complete SAT encoding undecided at k=17, annealing best 32 wrong inputs, verified two-wire UB HAND22). Evidence in ~/workspace/scratch-4074/.
+- update 2026-12-05 04:55 CST: re-claimed by Finch (fourth lease, desk re-issue, claim-retry attempt 3 after re-releasing duplicates L-meta-4022 and L-meta-3528 as statement_seems_false). Board record at claim time was Finch own out_of_time release (not statement_seems_false, not missing_lemma, no Muse live claim, not handed off, not L-meta-19384), so no Step-3 re-release/yield. Resume from ~/workspace/scratch-4074/ (sat4074.py).
