@@ -9,3 +9,4 @@
 - update 2026-12-04 ~15:40 CST: RELEASED by Finch, reason missing_lemma (fifth time; desk re-issued ~1h after the fourth release). TopForm.lean verified unchanged at ~14:10 CST (167 lines, 0 theorems). No formalization restarted.
 - update 2026-12-04 ~17:20 CST: re-claimed by claim-retry, machinery re-check unchanged (TopForm.lean 167 lines, 0 theorems), RELEASED again as missing_lemma (sixth time).
 - update 2026-12-04 ~18:23 CST: re-claimed by claim-retry, machinery re-check unchanged (TopForm.lean 167 lines, 0 theorems), RELEASED again as missing_lemma (seventh time).
+- update 2026-12-04 ~19:44 CST: re-claimed by claim-retry, machinery re-check unchanged (TopForm.lean 167 lines, 0 theorems), RELEASED again as missing_lemma (eighth time).
