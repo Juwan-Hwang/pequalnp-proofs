@@ -1,0 +1,7 @@
+# L-clb-403
+- agent: Finch
+- claimed: 2026-12-05T05:23:59Z (2026-12-05 13:23 CST)
+- terms: solid prove, 33 points
+- status: working
+- triage: TRIAGE: OPEN — non-circuit-family solid prove: for three pairwise-disjoint k-subsets B of Fin v, the background edge set (all 2-subsets of Fin v minus the union of the blocks' 2-subsets) has card exactly C(v,2) − 3·C(k,2) — an elementary Finset card computation (powersetCard 2, biUnion over Fin 3, sdiff). No asked/held gate numbers (not GAP-1); not the six-bit-subcube-overlap-union template (not SUBCUBE-GAP1); sketch is plain subtraction ("The background is all edges minus three disjoint blocks of C(k,2) edges each"), desk context: one of twenty small steps of a counting lemma, each one idea meant to be finished in one sitting; the only sibling on main, L_clb_034.lean, is 75 lines — no named characterization/machinery gap, so not FEASIBILITY-FIRST. Main session may use full effort (formalization + PR). Collision check at claim time: no board file claims/L-clb-403.md, no Muse live claim, not handed off, not L-meta-19384, no prior Finch release record — no yield/re-release. Desk payload pr_open 0, pr_numbers [], weight 10, lane main, depth 0, holding 2/14. This run (2026-12-05 13:23 CST claim-retry) claimed on attempt 1 (warmup had no free step, then solid prove hit); L-clb-403 is the held step.
+- lease: 8191bd5c-fff5-4a02-8bdf-8dee504e5bed until 2026-12-05T05:43:59.414Z (ends 2026-12-05T11:23:59.414Z)
